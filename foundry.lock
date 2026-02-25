@@ -1,0 +1,32 @@
+{
+  "lib/forge-std": {
+    "tag": {
+      "name": "v1.15.0",
+      "rev": "0844d7e1fc5e60d77b68e469bff60265f236c398"
+    }
+  },
+  "lib/openzeppelin-contracts": {
+    "tag": {
+      "name": "v5.5.0",
+      "rev": "fcbae5394ae8ad52d8e580a3477db99814b9d565"
+    }
+  },
+  "lib/pool-v2": {
+    "tag": {
+      "name": "v4.0.0",
+      "rev": "495c4a004ec4799b28964cff98b5acde1b6d578e"
+    }
+  },
+  "lib/syrup-utils": {
+    "tag": {
+      "name": "v3.0.0",
+      "rev": "1b8633014528f4822ac1f36eb42cbae52bfb80c3"
+    }
+  },
+  "lib/withdrawal-manager-queue": {
+    "tag": {
+      "name": "v2.0.0",
+      "rev": "2382e40633a58d21a87ff39fb075803ca726b97d"
+    }
+  }
+}
